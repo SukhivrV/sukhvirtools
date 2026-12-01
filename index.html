@@ -141,5 +141,6 @@ const sections=[...document.querySelectorAll('main section[id]')];
 sectionLinks.forEach(link=>link.addEventListener('click',event=>{const targetId=link.getAttribute('href');if(targetId&&targetId.startsWith('#')){event.preventDefault();document.querySelector(targetId)?.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',targetId);}}));
 if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){sectionLinks.forEach(link=>{const active=link.dataset.section===entry.target.id;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});}});},{rootMargin:'-30% 0px -60% 0px',threshold:0});sections.forEach(section=>observer.observe(section));}
 </script>
+<script src="pointer-motion.js" defer></script>
 </body>
 </html>
