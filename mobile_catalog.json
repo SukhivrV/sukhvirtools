@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "product": "Sukhvir BIM Suite",
   "website": "https://sukhivrv.github.io/sukhvirtools/",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-01",
   "compatibility": {
     "revit": "2025+",
     "platform": "Windows 10/11 64-bit",
@@ -20,7 +20,9 @@
     "Beam Tools",
     "Column Tools",
     "Pile Tools",
-    "Wall Tools"
+    "Wall Tools",
+    "Dimensions",
+    "About"
   ],
   "tools": [
     {
@@ -164,6 +166,54 @@
       "name": "Wall Split",
       "category": "Wall Tools",
       "description": "Split walls at chosen levels while keeping the original mark and zero base/top offsets.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 19,
+      "name": "DWG Graphics",
+      "category": "Annotations & Sheets",
+      "description": "Apply or reset per-element graphics overrides for linked DWGs, including color, line weight and pattern, halftone and transparency. Scope changes to the active view, selected plans or each DWG’s own view.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 20,
+      "name": "Section to Sheet",
+      "category": "Annotations & Sheets",
+      "description": "Create a section from a plan and place it on a selected sheet. The tool finds available space while accounting for existing viewports, schedules and title block margins.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 21,
+      "name": "Beam End Connection",
+      "category": "Beam Tools",
+      "description": "Find beam ends that miss column centres or wall centrelines, highlight them, and choose which to fix by extending or trimming the beam or snapping it to the support centre.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 22,
+      "name": "Quantification",
+      "category": "Dimensions",
+      "description": "Export a structural quantity takeoff CSV for foundations, columns, framing, walls and floors, grouped by level, element class, type and concrete grade, with counts, slab area and volume.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 23,
+      "name": "Quick Setting-Out",
+      "category": "Dimensions",
+      "description": "Automatically dimension structural and architectural elements, slab openings and voids to nearby grids, with optional grid chains and overall dimensions.",
+      "availability": "documentation",
+      "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
+    },
+    {
+      "id": 24,
+      "name": "Plugin Disclaimer",
+      "category": "About",
+      "description": "Review the plugin’s usage terms, result verification responsibilities, backup guidance and source code rights.",
       "availability": "documentation",
       "detailUrl": "https://sukhivrv.github.io/sukhvirtools/features.html"
     }
