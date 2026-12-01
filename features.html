@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the 18 tools in Sukhvir BIM Suite: sheet production, schedule exchange, model modification, beam, column, pile and wall workflows for Revit 2025 and above.">
+    <meta name="description" content="Explore the 23 tools in Sukhvir BIM Suite: sheet production, schedule exchange, model modification, beam, column, pile and wall workflows for Revit 2025 and above.">
     <meta name="author" content="Sukhvir Verma">
     <meta name="theme-color" content="#0f172a">
     <meta property="og:title" content="Features | Sukhvir BIM Suite">
-    <meta property="og:description" content="18 pyRevit tools for structural modelling, documentation and quality checks in Autodesk Revit.">
+    <meta property="og:description" content="23 pyRevit tools for structural modelling, documentation and quality checks in Autodesk Revit.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sukhivrv.github.io/sukhvirtools/features.html">
     <meta property="og:image" content="https://sukhivrv.github.io/sukhvirtools/logo.png">
@@ -24,10 +24,10 @@
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="navbar" aria-label="Primary navigation"><div class="nav-container"><a href="index.html" class="nav-logo" aria-label="Sukhvir BIM Suite home"><img src="logo.png" alt="" class="nav-logo-img"><span>Sukhvir BIM Suite</span></a><div class="nav-links"><a href="index.html">About</a><a href="features.html" class="active" aria-current="page">Features</a><a href="contact.html">Contact</a><a href="download.html" class="btn btn-primary nav-cta">Download</a></div></div></nav>
 <main id="main-content">
-<section class="page-header"><div class="eyebrow">18 tools. Six panels.</div><h1>Structural Revit productivity</h1><p>Purpose-built commands for sheet production, schedule exchange, model modification, numbering and quality checks&mdash;all inside the Revit environment.</p></section>
+<section class="page-header"><div class="eyebrow">23 tools + disclaimer. Seven panels.</div><h1>Structural Revit productivity</h1><p>Purpose-built commands for sheet production, schedule exchange, model modification, numbering and quality checks&mdash;all inside the Revit environment.</p></section>
 <section class="content"><div class="content-container">
 
-<h2 class="category-heading"><span class="cat-icon" data-lucide="file-spreadsheet" aria-hidden="true"></span>Annotations &amp; Sheets<span class="tool-group-count">6 tools</span></h2>
+<h2 class="category-heading"><span class="cat-icon" data-lucide="file-spreadsheet" aria-hidden="true"></span>Annotations &amp; Sheets<span class="tool-group-count">8 tools</span></h2>
 <div class="tool-list">
 <div class="tool-card"><img src="icons/CreateSheets.png" alt="Create Sheets tool icon" class="tool-icon"><h3>Create Sheets</h3><p>Reads a workbook and creates Revit sheets from Sheet Number, Sheet Name and Title Block. Drawing Category and Drawing Series parameters are filled at the same time.</p><span class="usecase"><strong>Workbook columns</strong>Sheet Number, Sheet Name, 01 - Drawing Category, 02 - Drawing Series, Title Block</span></div>
 <div class="tool-card"><img src="icons/AssignViews.png" alt="Assign Views on Sheets tool icon" class="tool-icon"><h3>Assign Views on Sheets</h3><p>Places one or more views on selected sheets. Multi-view matching uses similar sheet and view names; placement can use typed millimetres or picked reference points, and picked coordinates are reused across target sheets.</p><span class="usecase"><strong>Use case</strong>Standardise plan and section placement across an entire drawing set.</span></div>
@@ -35,6 +35,8 @@
 <div class="tool-card"><img src="icons/ExportImportSchedules.png" alt="Export and Import Schedules tool icon" class="tool-icon"><h3>Export &amp; Import Schedules</h3><p>Exports a Revit schedule to .xlsx and imports eligible edits back. Rows match by element GUID, with Element ID as fallback; calculated and read-only fields are skipped. Blank cells mean &ldquo;no change&rdquo; and type-parameter edits must agree across rows of the same type.</p><span class="usecase"><strong>Use case</strong>Let the team edit schedule data in Excel and bring it back safely.</span></div>
 <div class="tool-card"><img src="icons/AnnotationFixer.png" alt="Annotation Fixer tool icon" class="tool-icon"><h3>Annotation Fixer</h3><p>Checks selected sheets for views, legends, schedules and text notes outside the title block. Optionally aligns an issue to a correctly positioned example on another sheet.</p><span class="usecase"><strong>Use case</strong>Catch layout mistakes before sheets are issued.</span></div>
 <div class="tool-card"><img src="icons/ElementHistory.png" alt="Element History tool icon" class="tool-icon"><h3>Element History</h3><p>Start or stop change logging, or inspect selected elements. The log records added and modified elements; worksharing data can include creator, last editor and checkout status.</p><span class="usecase"><strong>Log file</strong>Documents\Revit_Element_Log.txt</span></div>
+<div class="tool-card"><img src="icons/ExportDrawings.png" alt="DWG Graphics tool icon" class="tool-icon"><h3>DWG Graphics</h3><p>Apply or reset per-element overrides for linked DWGs, including line color, weight and pattern, halftone and transparency. Choose the active view, selected plan views or each DWG’s own view.</p><span class="usecase"><strong>Use case</strong>Make linked CAD backgrounds readable and consistent across documentation views.</span></div>
+<div class="tool-card"><img src="icons/CreateSheets.png" alt="Section to Sheet tool icon" class="tool-icon"><h3>Section to Sheet</h3><p>Draw a section in plan, choose its level coverage, then place it on a selected sheet. The tool looks for free space around viewports, schedules and title block margins.</p><span class="usecase"><strong>Use case</strong>Create and document a section without manually searching for a clear sheet location.</span></div>
 </div>
 
 <h2 class="category-heading"><span class="cat-icon" data-lucide="drafting-compass" aria-hidden="true"></span>Model Modification<span class="tool-group-count">2 tools</span></h2>
@@ -43,11 +45,12 @@
 <div class="tool-card"><img src="icons/JoinGeometry.png" alt="Join Geometry tool icon" class="tool-icon"><h3>Join Geometry</h3><p>Works on elements visible in the active view. Choose two categories and optionally choose which category cuts the other for newly created joins. Existing join order is left unchanged.</p><span class="usecase"><strong>Use case</strong>Cleanly join beams and columns across an entire floor in one operation.</span></div>
 </div>
 
-<h2 class="category-heading"><span class="cat-icon" data-lucide="ruler" aria-hidden="true"></span>Beam Tools<span class="tool-group-count">3 tools</span></h2>
+<h2 class="category-heading"><span class="cat-icon" data-lucide="ruler" aria-hidden="true"></span>Beam Tools<span class="tool-group-count">4 tools</span></h2>
 <div class="tool-list">
 <div class="tool-card"><img src="icons/ConcreteBeamNumber.png" alt="Concrete Beam Number tool icon" class="tool-icon"><h3>Concrete Beam Number</h3><p>Numbers framing with Structural Material = KLD_STR_Concrete_IN-SITU. Horizontal beams go first, followed by vertical beams; results are written to Mark.</p><span class="usecase"><strong>Use case</strong>Number an entire concrete floor plate without manual mark edits.</span></div>
 <div class="tool-card"><img src="icons/SteelBeamNumber.png" alt="Steel Beam Number tool icon" class="tool-icon"><h3>Steel Beam Number</h3><p>Numbers framing with Structural Material = KLD_STR_STEEL_HOT ROLLED. Uses the same plan-view order and adds the SB prefix to Mark.</p><span class="usecase"><strong>Use case</strong>Keep steel and concrete marks separate across a large model.</span></div>
 <div class="tool-card"><img src="icons/BeamCoordinates.png" alt="Beam Coordinates tool icon" class="tool-icon"><h3>Beam Coordinates</h3><p>Pick structural framing members and write start, end and centre X/Y values in survey-point coordinates.</p><span class="usecase"><strong>Use case</strong>Prepare beam setting-out data without manual lookups.</span></div>
+<div class="tool-card"><img src="icons/BeamCoordinates.png" alt="Beam End Connection tool icon" class="tool-icon"><h3>Beam End Connection</h3><p>Identify beam ends that do not land on column centres or wall centrelines, highlight them, then extend, trim or snap selected ends to the support centre.</p><span class="usecase"><strong>Use case</strong>Review and correct beam support alignment before coordination.</span></div>
 </div>
 
 <h2 class="category-heading"><span class="cat-icon" data-lucide="columns-3" aria-hidden="true"></span>Column Tools<span class="tool-group-count">2 tools</span></h2>
@@ -69,6 +72,10 @@
 <div class="tool-card"><img src="icons/WallSplit.png" alt="Wall Split tool icon" class="tool-icon"><h3>Wall Split</h3><p>Select walls and choose which levels should become split points. New wall segments keep the original Mark and use zero base and top offsets. Walls without a top constraint are skipped.</p><span class="usecase"><strong>Use case</strong>Split retaining and core walls at staged-pour levels in seconds.</span></div>
 </div>
 
+<h2 class="category-heading"><span class="cat-icon" data-lucide="ruler" aria-hidden="true"></span>Dimensions<span class="tool-group-count">2 tools</span></h2><div class="tool-list">
+<div class="tool-card"><img src="icons/BeamCoordinates.png" alt="Quantification tool icon" class="tool-icon"><h3>Quantification</h3><p>Export structural quantities for foundations, columns, framing, walls and floors to CSV. Results include element counts, slab area and volume, grouped by level, element class, type and concrete grade.</p><span class="usecase"><strong>Use case</strong>Prepare a consistent structural quantity summary for review and reporting.</span></div>
+<div class="tool-card"><img src="icons/ExportImportSchedules.png" alt="Quick Setting-Out tool icon" class="tool-icon"><h3>Quick Setting-Out</h3><p>Automatically dimension columns, walls, floors, foundations, shaft openings and slab voids to nearby grids. Optional grid chains and overall dimensions are available.</p><span class="usecase"><strong>Use case</strong>Build setting-out dimensions quickly while reducing duplicate or crowded dimension lines.</span></div></div>
+<h2 class="category-heading"><span class="cat-icon" data-lucide="info" aria-hidden="true"></span>About<span class="tool-group-count">1 command</span></h2><div class="tool-list"><div class="tool-card"><img src="icons/AnnotationFixer.png" alt="Plugin Disclaimer icon" class="tool-icon"><h3>Plugin Disclaimer</h3><p>Review plugin usage terms, result verification responsibilities, backup guidance and source code rights.</p><span class="usecase"><strong>Use case</strong>Understand the plugin’s usage and responsibility terms.</span></div></div>
 <div class="cta-box"><div class="eyebrow">Good practice</div><h2>Review every result</h2><p>The suite supports repetitive work, but professional review remains essential. Verify outputs and keep project backups before issuing models, drawings or schedules.</p><a href="download.html" class="btn btn-primary"><i data-lucide="download" aria-hidden="true"></i> Get the extension</a></div>
 </div></section></main>
 <footer><div class="footer-container"><div class="footer-brand"><img src="logo.png" alt="" class="footer-logo"><div><strong>Sukhvir BIM Suite</strong><span>Revit productivity tools for structural BIM.</span></div></div><div class="footer-links"><a href="index.html">About</a><a href="features.html">Features</a><a href="download.html">Download</a><a href="contact.html">Contact</a></div><p>Copyright &copy; 2026 Sukhvir Verma. All rights reserved.</p></div></footer>
